@@ -1,0 +1,17 @@
+### Standard metadata format
+Block explorer uses a json string format metadata in asset mint transaction for showing asset information. Follow the format below to show the correct information.
+
+| field | format |
+| ------ | ------ |
+| name | maximum 30 characters limit |
+| description | maximum 4000 characters limit |
+| icon_url | 180px × 180px (png, jpg, svg) |
+
+#### Sample
+```
+{
+    “name”: “Sample Asset”,
+    “description”: “This is a sample asset for test.”,
+    “icon_url”: “https://sample.com/sample/icon.png”
+}
+```
