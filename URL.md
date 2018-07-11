@@ -16,6 +16,8 @@
   - ex) /parcel/0x767571cbb21b35c50cb62a7502fe34d11455e5573079802379633a742cb300ed
 - `/parcels`
   - Show latest parcels
+- `/parcelsPending`
+  - Show pending parcels
 ### Transaction
 - `/tx/:txHash`
   - Show transaction information corresponding to txHash
