@@ -4,7 +4,7 @@ Block explorer uses a json string format metadata in asset mint transaction for 
 | field | format |
 | ------ | ------ |
 | name | maximum 30 characters limit |
-| description | maximum 4000 characters limit |
+| description | maximum 200 characters limit |
 | icon_url | 180px × 180px (png, jpg, svg) |
 
 #### Sample
