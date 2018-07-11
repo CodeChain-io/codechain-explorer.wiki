@@ -1,1 +1,1 @@
-Welcome to the codechain-explorer wiki!
+CodeChain explorer is simple, easy to use, an open-source visualization tool for viewing activity on the underlying blockchain network.
