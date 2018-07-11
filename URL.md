@@ -28,4 +28,5 @@
   - ex) /asset/0x767571cbb21b35c50cb62a7502fe34d11455e5573079802379633a742cb300ed
 ### Address
 - `/address/:address`
-  - ex) /asset/:addressFormat
+  - Show address information corresponding to address
+  - ex) /asset/ccaqqqkaap2nqe3zrmlhc983jy80zu08gefawqwxtzfvcec6z2qskfdrhcgc34rh
