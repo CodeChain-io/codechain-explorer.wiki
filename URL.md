@@ -16,7 +16,7 @@
   - ex) /parcel/0x767571cbb21b35c50cb62a7502fe34d11455e5573079802379633a742cb300ed
 - `/parcels`
   - Show latest parcels
-- `/parcelsPending`
+- `/parcels-pending`
   - Show pending parcels
 ### Transaction
 - `/tx/:txHash`
@@ -29,9 +29,9 @@
   - Show asset scheme information corresponding to assetType
   - ex) /asset/0x767571cbb21b35c50cb62a7502fe34d11455e5573079802379633a742cb300ed
 ### Address
-- `/addrPlatform/:address`
+- `/addr-platform/:address`
   - Show balance and history of changing balange corresponding to plaform address
   - ex) /addrPlatform/ccaqqqkaap2nqe3zrmlhc983jy80zu08gefawqwxtzfvcec6z2qskfdrhcgc34rh
-- `/addrAsset/:address`
+- `/addr-asset/:address`
   - Show utxo and transaction history corresponding to asset transfer address
   - ex) /addrAsset/ccaqqqkaap2nqe3zrmlhc983jy80zu08gefawqwxtzfvcec6z2qskfdrhcgc34rh
