@@ -6,12 +6,16 @@ Block explorer uses a json string format metadata in asset mint transaction for 
 | name | maximum 30 characters limit |
 | description | maximum 200 characters limit |
 | icon_url | 180px × 180px (png, jpg, svg) |
+| gateway.url (optional) | HTTP API URL for sending a transaction |
 
 #### Sample
 ```
 {
     “name”: “Sample Asset”,
     “description”: “This is a sample asset for test.”,
-    “icon_url”: “https://sample.com/sample/icon.png”
+    “icon_url”: “https://sample.com/sample/icon.png”,
+    "gateway": {
+        "url": "https://gateway.codechain.io/api/"
+    }
 }
 ```
