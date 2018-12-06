@@ -15,7 +15,7 @@ Block explorer uses a json string format metadata in asset mint transaction for 
     “description”: “This is a sample asset for test.”,
     “icon_url”: “https://sample.com/sample/icon.png”,
     "gateway": {
-        "url": "https://gateway.codechain.io/api/"
+        "url": "https://gateway.codechain.io/api/transaction"
     }
 }
 ```
